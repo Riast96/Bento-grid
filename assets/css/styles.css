@@ -1,0 +1,673 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'DMSans';
+    src: url(../fonts/static/DMSans-Regular.ttf);
+}
+
+
+body {
+    background-color: #f5f5f5;
+    font-family: 'DMSans';
+    place-items: center;
+    width: 100%;
+    height: min-content;
+    padding: 2rem 1rem;
+    box-sizing: border-box;
+}
+
+.main {
+    display: grid;
+    height: min-content;
+    width: 100%;
+    box-sizing: border-box;
+    grid-template-areas:
+        "social"
+        "manage"
+        "maintain"
+        "schedule"
+        "grow"
+        "percentage"
+        "createWrite";
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+/* --- Social Media --- */
+
+.social-media {
+    grid-area: social;
+    width: 100%;
+    max-width: 343px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #7651dc;
+    border-radius: 10px;
+    padding: 2rem 0 0;
+    text-align: center;
+    color: white;
+}
+
+.social-media h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 1;
+    width: 70%;
+}
+
+.social-media .numero {
+    color: #ffcd6c;
+}
+
+.social-media .italic {
+    font-style: italic;
+}
+
+.rating {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.5rem 0 2rem;
+    width: fit-content;
+}
+
+.rating img {
+    width: 55%;
+    height: 100%;
+}
+
+.social-media p {
+    font-size: 1.1rem;
+}
+
+/* --- manage accounts --- */
+
+.manage-accounts {
+    grid-area: manage;
+    background-color: #ffffff;
+    max-width: 343px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    font-size: 1.2rem;
+    gap: 0.5rem;
+}
+
+.manage-accounts h2 {
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+.contenedor-imagen-manage {
+    width: 100%;
+    height: 100%;
+}
+
+.contenedor-imagen-manage img {
+    height: 90%;
+    width: 100%;
+    object-fit: cover;
+    box-shadow: -10px 10px 30px rgba(0, 0, 0, 0.02);
+}
+
+/* --- maintain schedule --- */
+
+.maintain-schedule {
+    grid-area: maintain;
+    background-color: #ffcc69;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    padding-bottom: 0;
+    gap: 1rem;
+    height: 11.5rem;
+    max-width: 343px;
+    box-sizing: border-box;
+}
+
+.maintain-schedule h2 {
+    line-height: 1;
+    font-size: 1.3rem;
+    width: 80%;
+}
+
+.contenedor-imagen-maintain {
+    width: 65%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.contenedor-imagen-maintain img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+/* --- Schedule social media --- */
+
+.schedule {
+    grid-area: schedule;
+    background-color: #dcd1fc;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    gap: 1rem;
+    max-width: 343px;
+    box-sizing: border-box;
+}
+
+.schedule h2 {
+    line-height: 1;
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+}
+
+.schedule p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 0.5rem;
+    width: calc(100% - 1rem);
+}
+
+.contenedor-imagen-schedule {
+    height: 64%;
+    width: 100%;
+}
+
+.contenedor-imagen-schedule img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    object-position: left;
+}
+
+/* --- grow followers --- */
+
+.grow-followers {
+    grid-area: grow;
+    background-color: #7651dc;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    gap: 1rem;
+    max-width: 343px;
+    box-sizing: border-box;
+}
+
+.grow-followers h2 {
+    line-height: 0.8;
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: white;
+    width: 75%;
+    text-align: center;
+    margin: 1.5rem 0 0;
+}
+
+.contenedor-imagen-grow {
+    height: 100%;
+    width: 64%;
+}
+
+.contenedor-imagen-grow img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    align-self: flex-start;
+}
+
+/* --- percentage --- */
+
+.percentage {
+    grid-area: percentage;
+    background-color: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.5rem;
+    max-width: 343px;
+    box-sizing: border-box;
+}
+
+.percentage h2 {
+    line-height: 0.8;
+    font-size: 4rem;
+}
+
+.percentage p {
+    font-size: 1.2rem;
+}
+
+.contenedor-imagen-percentage {
+    width: 90%;
+    height: 40%;
+}
+
+.contenedor-imagen-percentage img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    object-position: left;
+}
+
+/* --- create / write --- */
+
+.create-write {
+    grid-area: createWrite;
+    display: grid;
+    grid-template-areas:
+        'create'
+        'write';
+    gap: 1.5rem;
+    max-width: 343px;
+    box-sizing: border-box;
+}
+
+.create-post {
+    grid-area: create;
+    background-color: #faeee2;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    gap: 2rem;
+    box-sizing: border-box;
+}
+
+.create-post h2 {
+    line-height: 1;
+    font-weight: 600;
+    font-size: 1.8rem;
+}
+
+.create-post img {
+    width: 70%;
+    align-self: flex-start;
+}
+
+.create-post span {
+    font-style: italic;
+    color: #7556c0;
+    font-weight: 600;
+}
+
+.write-ai {
+    grid-area: write;
+    background-color: #ffcc69;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    gap: 1.5rem;
+    box-sizing: border-box;
+}
+
+.write-ai h2 {
+    line-height: 1;
+    font-size: 1.8rem;
+}
+
+.write-ai img {
+    width: 80%;
+    align-self: flex-start;
+}
+
+@media (min-width: 610px) and (max-width: 1199px) {
+    .main {
+        display: grid;
+        height: min-content;
+        width: 100%;
+        box-sizing: border-box;
+        grid-template-columns: repeat(2, 16rem);
+        grid-template-rows: 20rem repeat(3, 15rem);
+        grid-template-areas:
+            'social social'
+            'manage maintain'
+            'grow schedule'
+            'percentage schedule'
+            'createWrite createWrite';
+        gap: 2rem;
+        justify-content: center;
+    }
+
+    /* --- social media --- */
+
+    .social-media {
+        max-width: none;
+        width: 100%;
+    }
+
+    .social-media h1 {
+        font-size: 3.5rem;
+        width: 90%;
+    }
+
+    .rating img {
+        width: 55%;
+        height: 100%;
+    }
+
+    .social-media p {
+        font-size: 1.2rem;
+    }
+
+    /* --- manage accounts --- */
+
+    .manage-accounts {
+        max-width: none;
+        padding: 1.5rem 0 1.5rem 1.5rem;
+    }
+
+    .manage-accounts h2 {
+        font-size: 1.8rem;
+        width: 80%;
+        align-self: flex-start;
+    }
+
+    .contenedor-imagen-manage {
+        height: 4rem;
+    }
+
+    .contenedor-imagen-manage img {
+        height: 100%;
+        object-position: left;
+        aspect-ratio: 1/1;
+    }
+
+    /* --- maintain schedule --- */
+
+    .maintain-schedule {
+        max-width: none;
+        height: 100%;
+    }
+
+    .maintain-schedule h2 {
+        font-size: 1.8rem;
+    }
+
+    .contenedor-imagen-maintain {
+        width: 100%;
+    }
+
+    .contenedor-imagen-maintain img {
+        aspect-ratio: 1/1;
+    }
+
+    /* --- Schedule social media --- */
+
+    .schedule {
+        max-width: none;
+        padding: 1.5rem 0 1.5rem 1.5rem;
+    }
+
+    .schedule h2 {
+        font-size: 1.8rem;
+        margin: 1rem 0 0;
+    }
+
+    .schedule p {
+        text-align: start;
+        width: 85%;
+        align-self: flex-start;
+        margin-bottom: 0.8rem;
+    }
+
+    .contenedor-imagen-schedule {
+        height: 100%;
+    }
+
+    .contenedor-imagen-schedule img {
+        object-fit: cover;
+    }
+
+    /* --- grow followers --- */
+
+    .grow-followers {
+        max-width: none;
+    }
+
+    .grow-followers h2 {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+
+    .contenedor-imagen-grow {
+        width: 55%;
+    }
+
+    /* --- percentage --- */
+
+    .percentage {
+        max-width: none;
+    }
+
+    .percentage h2 {
+        font-size: 3.5rem;
+    }
+
+    .contenedor-imagen-percentage img {
+        object-position: bottom;
+    }
+
+    /* --- create / write --- */
+
+    .create-write {
+        grid-template-areas:
+            'create write';
+        gap: 2rem;
+        max-width: none;
+    }
+
+    .create-post {
+        width: 16rem;
+        justify-content: space-between;
+    }
+
+    .create-post h2 {
+        font-size: 2rem;
+    }
+
+    .create-post img {
+        width: 100%;
+    }
+}
+
+@media (min-width: 1200px) {
+    .main {
+        display: grid;
+        height: min-content;
+        width: 100%;
+        box-sizing: border-box;
+        grid-template-columns: repeat(4, 16rem);
+        grid-template-rows: 20rem 15rem 15rem;
+        grid-template-areas:
+            'createWrite social social schedule'
+            'createWrite manage maintain schedule'
+            'createWrite percentage grow grow';
+        gap: 2rem;
+        justify-content: center;
+    }
+
+    /* --- social media --- */
+
+    .social-media {
+        max-width: none;
+        padding: 3rem 0 1rem;
+    }
+
+    .social-media h1 {
+        font-size: 3.5rem;
+        width: 90%;
+    }
+
+    .rating img {
+        width: 55%;
+        height: 100%;
+    }
+
+    .social-media p {
+        font-size: 1.2rem;
+    }
+
+    /* --- manage accounts --- */
+
+    .manage-accounts {
+        max-width: none;
+        padding: 1.5rem 0 1.5rem 1.5rem;
+    }
+
+    .manage-accounts h2 {
+        font-size: 1.8rem;
+        width: 80%;
+        align-self: flex-start;
+    }
+
+    .contenedor-imagen-manage {
+        height: 4rem;
+    }
+
+    .contenedor-imagen-manage img {
+        height: 100%;
+        object-position: left;
+        aspect-ratio: 1/1;
+    }
+
+    /* --- maintain schedule --- */
+
+    .maintain-schedule {
+        max-width: none;
+        height: 100%;
+    }
+
+    .maintain-schedule h2 {
+        font-size: 1.8rem;
+    }
+
+    .contenedor-imagen-maintain {
+        width: 100%;
+    }
+
+    .contenedor-imagen-maintain img {
+        aspect-ratio: 1/1;
+    }
+
+    /* --- Schedule social media --- */
+
+    .schedule {
+        max-width: none;
+        padding: 1.5rem 0 1.5rem 1.5rem;
+    }
+
+    .schedule h2 {
+        font-size: 1.8rem;
+        margin: 1rem 0 0;
+    }
+
+    .schedule p {
+        text-align: start;
+        width: 85%;
+        align-self: flex-start;
+        margin-bottom: 0.8rem;
+    }
+
+    .contenedor-imagen-schedule {
+        height: 70%;
+    }
+
+    .contenedor-imagen-schedule img {
+        object-fit: cover;
+    }
+
+    /* --- grow followers --- */
+
+    .grow-followers {
+        flex-direction: row;
+        max-width: none;
+    }
+
+    .grow-followers h2 {
+        line-height: 1;
+        font-size: 2.3rem;
+        text-align: left;
+        margin: 0;
+    }
+
+    /* --- percentage --- */
+
+    .percentage {
+        padding: 1.5rem;
+        max-width: none;
+    }
+
+    .percentage h2 {
+        font-size: 3.5rem;
+    }
+
+
+    .contenedor-imagen-percentage {
+        width: 80%;
+    }
+
+    .contenedor-imagen-percentage img {
+        object-position: bottom;
+    }
+
+    /* --- create / write --- */
+
+    .create-write {
+        max-width: none;
+    }
+
+    .create-post {
+        padding: 1.5rem;
+        gap: 1rem;
+        height: 25rem;
+    }
+
+    .create-post h2 {
+        font-size: 2.2rem;
+    }
+
+    .create-post img {
+        width: 100%;
+    }
+
+    .write-ai {
+        height: 27.5rem;
+    }
+
+    .write-ai h2 {
+        font-size: 2.2rem;
+    }
+
+    .write-ai img {
+        width: 100%;
+        align-self: flex-start;
+    }
+}
